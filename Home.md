@@ -1,4 +1,4 @@
-register and login 
+register and login
 	post username, password, email, nickname(register)
 	post username, password(login)
 1 event layout
