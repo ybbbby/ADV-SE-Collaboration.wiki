@@ -1,19 +1,4 @@
-register and login
-* post username, password, email, nickname(register)
-* post username, password(login)
-
-1 event layout
-* get ？location(x,y)
-* （event list)
-
-2 user’s event,   // like coursework
-* get (cookie) 
-* {event list}
-
-3 event description
-* post comment
-* get ? (event id)
-* {detail of this event and comment}
-
-
-post createEvent (title,location,time,description,image,hostID)
+### 1. What will your project do?
+We want to build an event management website. The service allows users to browse, create, and promote local events. The application will recommend and rank events according to the users‘ current location. For each event, the organizer will add a description, location, and time. The other participants can quickly join the event and add comments or likes to the event. Therefore, our website will allow users to know people with similar interests nearby to expand their social circles.
+### 2. Who or what will be its users?
+The users are those who want to organize a public event (organizer), and those who want to know about other people nearby by joining some social events (participants). Our website will have a simple registration flow using google login API. The user system will allow users to manage their past, future, and saved events. The email address will allow the system to give notifications for incoming events. For each event, the organizer and other participants will have different permissions since only the organizer can modify or cancel the event.
